@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ApplicationPackage 
+    SchemaVersion="1.0" 
+    AppVersion="1.0.0" 
+    Name="Калькулятор сум" 
+    Description="Плагін для швидкого підрахунку довжин та площ" 
+    Author="Oles">
+
+    <Components>
+        <!-- Використовуємо перевірений рядок вимог із твого першого проекту -->
+        <RuntimeRequirements OS="Win64" Platform="AutoCAD" SeriesMin="R24.0" />
+        
+        <ComponentEntry 
+            AppName="AutoCAD_Oles_Tools" 
+            Version="1.0.0" 
+            ModuleName="./Contents/AutoCAD_Oles_Tools.dll" 
+            LoadOnAutoCADStartup="True">
+        </ComponentEntry>
+    </Components>
+
+</ApplicationPackage>
